@@ -114,6 +114,9 @@ static const VoltagePoint charge_curve[] = {
   {50,  4130},
   {60,  4190},
   {70,  4250},
+  {80,  4275},
+  {90,  4300},
+  {100, 4320},
 };
 #elif PLATFORM_SPALDING
 // When the voltage drops below these (mV), the watch will start heading for standby (after delay)
